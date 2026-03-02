@@ -25,9 +25,10 @@ class QuantumModel:
         kr, kR, kgamma = k_grids[0], k_grids[1], k_grids[2]
         
         # Define reduced masses for the chosen coordinate system (e.g., Jacobi)
-        mu_r = 14583.0      # O-O stretch reduced mass in a.u.
-        mu_R = 21874.0      # O to O2 center-of-mass reduced mass in a.u.
-        mu_gamma = 50000.0  # Effective angular mass
+        # See MANUAL.pdf for reference
+        mu_r = 14583.0       
+        mu_R = 21874.0      
+        mu_gamma = 50000.0  
         
         # Construct the diagonal momentum-space kinetic energy operator
         T_k = (kr**2)/(2.0 * mu_r) + (kR**2)/(2.0 * mu_R) + (kgamma**2)/(2.0 * mu_gamma)
