@@ -1,0 +1,32 @@
+# ==============================================================================
+# QProp Configuration Template
+# ==============================================================================
+
+simulation:
+  time_total: 5000.0       # Total simulation time in atomic units (a.u.)
+  dt: 0.1                  # Time step (a.u.)
+  save_every: 100          # Save populations and 1D projections every N steps
+  output_dir: "output_generalized_qd"
+
+states:
+  num_states: 4            # Number of coupled diabatic electronic states
+  state_names: ["X", "A", "B", "R"] # Used for plotting legends
+
+# Define arbitrary degrees of freedom. The order here determines the array axes.
+# Axis 0 = r, Axis 1 = R, Axis 2 = gamma, etc.
+# Note: Masses are defined in the user_model.py since they may depend on coordinates.
+grid:
+  - name: "r"
+    min: 1.4
+    max: 4.0
+    points: 180
+
+  - name: "R"
+    min: 1.8
+    max: 18.0
+    points: 450
+
+  - name: "gamma"
+    min: 1.0
+    max: 2.8
+    points: 64
